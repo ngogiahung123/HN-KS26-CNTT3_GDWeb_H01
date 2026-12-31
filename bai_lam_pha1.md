@@ -1,8 +1,8 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 03
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:** Ngô Gia Hưng
+- **Lớp:** CNTT3
 - **Link repository:**
 - **Hệ điều hành (Windows/macOS):**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
