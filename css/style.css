@@ -99,12 +99,16 @@ h1 {
 
 .header-inner {
   padding: 0.75rem 0;
+  justify-content: space-between;
+  text-align: center;
+  gap: 1rem;
   /* HOAN_THIEN */
 }
 
 .main-nav ul {
+  display: flex;
+  gap: 1.5rem;
   /* HOAN_THIEN */
-}
 
 .card-list {
   /* HOAN_THIEN */
